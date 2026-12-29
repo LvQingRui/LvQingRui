@@ -483,19 +483,19 @@
     <use href="#day" x="1172" y="80"/>
   </g>
   <g>
-    <g transform="translate(50 102)"><use href="#day" class="snack l4" style="--lift:15px;animation-delay:-4.018s"/></g>
+    <g transform="translate(50 102)"><use href="#day" class="snack l3" style="--lift:15px;animation-delay:-4.018s"/></g>
     <g transform="translate(50 124)"><use href="#day" class="snack l1" style="--lift:-7px;animation-delay:-4.018s"/></g>
-    <g transform="translate(50 146)"><use href="#day" class="snack l2" style="--lift:-29px;animation-delay:-4.018s"/></g>
+    <g transform="translate(50 146)"><use href="#day" class="snack l1" style="--lift:-29px;animation-delay:-4.018s"/></g>
     <g transform="translate(50 168)"><use href="#day" class="snack l1" style="--lift:-51px;animation-delay:-4.018s"/></g>
     <g transform="translate(72 36)"><use href="#day" class="snack l1" style="--lift:76px;animation-delay:-3.850s"/></g>
     <g transform="translate(72 58)"><use href="#day" class="snack l1" style="--lift:54px;animation-delay:-3.850s"/></g>
     <g transform="translate(72 80)"><use href="#day" class="snack l1" style="--lift:32px;animation-delay:-3.850s"/></g>
-    <g transform="translate(72 102)"><use href="#day" class="snack l2" style="--lift:10px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 102)"><use href="#day" class="snack l1" style="--lift:10px;animation-delay:-3.850s"/></g>
     <g transform="translate(72 124)"><use href="#day" class="snack l1" style="--lift:-12px;animation-delay:-3.850s"/></g>
-    <g transform="translate(72 146)"><use href="#day" class="snack l4" style="--lift:-34px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 146)"><use href="#day" class="snack l3" style="--lift:-34px;animation-delay:-3.850s"/></g>
     <g transform="translate(72 168)"><use href="#day" class="snack l1" style="--lift:-56px;animation-delay:-3.850s"/></g>
     <g transform="translate(94 36)"><use href="#day" class="snack l1" style="--lift:70px;animation-delay:-3.682s"/></g>
-    <g transform="translate(94 58)"><use href="#day" class="snack l3" style="--lift:48px;animation-delay:-3.682s"/></g>
+    <g transform="translate(94 58)"><use href="#day" class="snack l2" style="--lift:48px;animation-delay:-3.682s"/></g>
     <g transform="translate(94 80)"><use href="#day" class="snack l1" style="--lift:26px;animation-delay:-3.682s"/></g>
     <g transform="translate(94 102)"><use href="#day" class="snack l1" style="--lift:4px;animation-delay:-3.682s"/></g>
     <g transform="translate(94 124)"><use href="#day" class="snack l1" style="--lift:-18px;animation-delay:-3.682s"/></g>
@@ -515,7 +515,7 @@
     <g transform="translate(138 124)"><use href="#day" class="snack l1" style="--lift:-29px;animation-delay:-3.345s"/></g>
     <g transform="translate(138 146)"><use href="#day" class="snack l1" style="--lift:-51px;animation-delay:-3.345s"/></g>
     <g transform="translate(226 102)"><use href="#day" class="snack l1" style="--lift:-16px;animation-delay:-2.671s"/></g>
-    <g transform="translate(248 58)"><use href="#day" class="snack l3" style="--lift:30px;animation-delay:-2.503s"/></g>
+    <g transform="translate(248 58)"><use href="#day" class="snack l2" style="--lift:30px;animation-delay:-2.503s"/></g>
     <g transform="translate(248 124)"><use href="#day" class="snack l1" style="--lift:-36px;animation-delay:-2.503s"/></g>
     <g transform="translate(248 146)"><use href="#day" class="snack l1" style="--lift:-58px;animation-delay:-2.503s"/></g>
     <g transform="translate(248 168)"><use href="#day" class="snack l1" style="--lift:-80px;animation-delay:-2.503s"/></g>
@@ -525,7 +525,7 @@
     <g transform="translate(336 102)"><use href="#day" class="snack l1" style="--lift:3px;animation-delay:-1.830s"/></g>
     <g transform="translate(336 124)"><use href="#day" class="snack l2" style="--lift:-19px;animation-delay:-1.830s"/></g>
     <g transform="translate(336 168)"><use href="#day" class="snack l1" style="--lift:-63px;animation-delay:-1.830s"/></g>
-    <g transform="translate(556 58)"><use href="#day" class="snack l3" style="--lift:63px;animation-delay:-0.146s"/></g>
+    <g transform="translate(556 58)"><use href="#day" class="snack l2" style="--lift:63px;animation-delay:-0.146s"/></g>
     <g transform="translate(578 124)"><use href="#day" class="snack l2" style="--lift:-8px;animation-delay:0.022s"/></g>
     <g transform="translate(600 102)"><use href="#day" class="snack l1" style="--lift:8px;animation-delay:0.191s"/></g>
     <g transform="translate(666 36)"><use href="#day" class="snack l1" style="--lift:58px;animation-delay:0.696s"/></g>
