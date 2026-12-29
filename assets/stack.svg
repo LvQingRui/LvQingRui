@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="158" viewBox="0 0 1200 158" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Python, Kotlin, Lua, Docker, Neovim, Git</title>
+  <style>
+    .names { fill: #43345d; font-size: 32px }
+    @media (max-width: 540px) {
+      .names { font-size: 39px }
+    }
+    @media (prefers-color-scheme: dark) {
+      .names { fill: #f4e8fc }
+    }
+  </style>
+  <defs>
+    <linearGradient id="kotlin" x1="0" y1="0" x2=".78" y2=".92">
+      <stop stop-color="#ffb96b"/><stop offset=".44" stop-color="#ff919c"/><stop offset="1" stop-color="#b49aee"/>
+    </linearGradient>
+    <path id="spark" fill="#ffbe64" stroke="none" d="M0-12Q1-1 11 0Q1 1 0 12Q-1 1-11 0Q-1-1 0-12"/>
+  </defs>
+  <g stroke="#382858" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Python -->
+    <g transform="translate(100 54)">
+      <path d="M-22-23V-31Q-22-44 0-44T22-30V-12Q22 0 9 0H-7Q-22 0-22 15V23H-28Q-43 23-43 0T-28-23H1" fill="#84c7ef"/>
+      <path d="M22 23V31Q22 44 0 44T-22 30V15Q-22 0-7 0H9Q22 0 22-12V-23H28Q43-23 43 0T28 23H-1" fill="#ffdc76"/>
+      <g fill="#382858" stroke="none">
+        <circle cx="-9" cy="-32" r="3.9"/><circle cx="9" cy="32" r="3.9"/>
+      </g>
+      <path stroke="#fffdf6" stroke-width="4" d="M-34 2Q-34-14-27-14H-22M34-2Q34 14 27 14H22"/>
+    </g>
+    <!-- Kotlin -->
+    <g transform="translate(300 54)">
+      <path d="M-38-30Q-38-38-30-38H34Q40-38 36-33L3 0L36 33Q40 38 34 38H-30Q-38 38-38 30Z" fill="url(#kotlin)"/>
+      <path d="M-35.4 12V-5.6L-5.6-35.4H12Z" fill="#aa95eb" stroke="none"/>
+      <path d="M-38-3L-3-38H-30Q-38-38-38-30Z" fill="#91cafd"/>
+      <path d="M2 0L-34 36" stroke-width="4.6"/>
+      <path d="M-29-22V-27Q-29-29-26-29H-22" stroke="white" stroke-width="4"/>
+    </g>
+    <!-- Lua -->
+    <g transform="translate(500 55)">
+      <circle r="45" stroke="#a590cb" stroke-width="3.7" stroke-dasharray="4 9"/>
+      <circle r="35" fill="#999bea"/>
+      <path d="M-26-8Q-23-18-14-23" stroke="#fdf9ff" stroke-width="4.5"/>
+      <circle cx="14" cy="-14" r="10.5" stroke="none" fill="white"/>
+      <circle cx="34" cy="-33" r="11" fill="#b5bafc" stroke-width="4.5"/>
+      <use href="#spark" x="-43" y="-31"/>
+      <path d="M-16 4V7M7 4V7M-9 11Q-4 17 0 11" stroke-width="4.4"/>
+      <path d="M-24 12H-21M12 12H15" stroke="#ffb5b9" stroke-width="5.3"/>
+    </g>
+    <!-- Docker -->
+    <g transform="translate(700 54)">
+      <path d="M-50 3V-12H-36V-26H-8V-40H6V-12H20V3Z" fill="#98d9ff" stroke-width="4.4"/>
+      <path d="M-36 1V-12H6M-22-26V2M-8-26H6M-8-26V2M6-12V2" stroke-width="3.9"/>
+      <path d="M-54 2H15Q27 2 32-5Q24-15 30-26Q41-22 43-12Q56-16 61-8Q55 2 43 2C34 28 17 40-10 40Q-48 40-54 2Z" fill="#7bc9ed"/>
+      <path d="M-44 19Q-18 28 2 17Q11 28 20 28Q9 37-10 37Q-33 37-44 19" fill="#e6fbf9" stroke="none"/>
+      <path d="M-50 13Q-34 22-23 12" stroke-width="4.2"/>
+      <circle cx="-12" cy="14" r="4" fill="#382858" stroke="none"/>
+      <path d="M-3 19H2" stroke="#ffadac" stroke-width="5"/>
+    </g>
+    <!-- Neovim -->
+    <g transform="translate(900 54)">
+      <path d="M-36-21L-14-40V40L-36 23Z" fill="#8bcdff"/>
+      <path d="M36 21L14 40V-40L36-23Z" fill="#74c8b0"/>
+      <path d="M-36-21L-14-40 36 21 14 40Z" fill="#a8db96"/>
+      <path d="M-23-20L-14-28M24 21L15 29" stroke="#f6ffe8" stroke-width="4.2"/>
+    </g>
+    <!-- Git -->
+    <g transform="translate(1100 54)">
+      <rect x="-34" y="-34" width="68" height="68" rx="8" fill="#ff926d" transform="rotate(45)"/>
+      <path d="M-15-30L19 4M0-15V19" stroke-width="8"/>
+      <g fill="#fff3df" stroke-width="4.5">
+        <circle cy="-15" r="7"/><circle cy="19" r="7"/><circle cx="19" cy="4" r="7"/>
+      </g>
+      <path d="M-30 2Q-32 0-29-3L-22-10" stroke="#ffddbc" stroke-width="4.2"/>
+    </g>
+  </g>
+  <g class="names" text-anchor="middle" font-family="'Arial Rounded MT Bold','Trebuchet MS',Arial,sans-serif" font-weight="bold">
+    <text x="100" y="141">Python</text>
+    <text x="300" y="141">Kotlin</text>
+    <text x="500" y="141">Lua</text>
+    <text x="700" y="141">Docker</text>
+    <text x="900" y="141">Neovim</text>
+    <text x="1100" y="141">Git</text>
+  </g>
+</svg>

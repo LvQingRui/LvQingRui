@@ -1,5 +1,7 @@
 <img src="./assets/jeffery.svg" width="100%" alt="Hi, I’m Jeffery. Python / Kotlin / Lua">
 
+<img src="./assets/stack.svg" width="100%" alt="Python、Kotlin、Lua、Docker、Neovim 和 Git">
+
 ### 我做的项目
 
 <img src="./assets/travel.svg" align="left" width="46" alt="">
@@ -17,6 +19,8 @@
 **[仪式感](https://github.com/LvQingRui/Ritual)** &nbsp; `Kotlin` `Compose`<br>
 手环一键记录，手机看统计。
 
----
-
 在我的 [Neovim](https://github.com/LvQingRui/.config) 里，`i` 上移，`h` 插入。
+
+<img src="https://raw.githubusercontent.com/LvQingRui/LvQingRui/profile-activity/contributions.svg" width="100%" alt="白猫追着小鱼跑过最近一年的 GitHub 贡献日历">
+
+<img src="./assets/nap.svg" width="100%" alt="白猫枕着小爪子睡着了">
