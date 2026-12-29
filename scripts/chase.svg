@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="204" viewBox="0 0 1200 204" role="img" aria-labelledby="title desc">
+  <title id="title">Jeffery’s contribution chase</title>
+  <desc id="desc">A white kitten chases a little fish across the GitHub contribution calendar for @LvQingRui. $period</desc>
+  <style>
+    .base { fill: #ebeef3 }
+    .l1 { fill: #99dfb9 }
+    .l2 { fill: #51c795 }
+    .l3 { fill: #23a67f }
+    .l4 { fill: #17795f }
+    .trail { stroke: #a991cb }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #262638 }
+      .l1 { fill: #276b5b }
+      .l2 { fill: #32a77c }
+      .l3 { fill: #51d69d }
+      .l4 { fill: #9ceec3 }
+      .trail { stroke: #c5abe8 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .race { animation: chase ${duration}s linear ${offset}s infinite }
+      .snack { animation: munch ${duration}s linear infinite }
+      .cat { animation: bound .56s ease-in-out infinite }
+      .leg { animation: stride .56s ease-in-out infinite }
+      .back { animation-delay: -.28s }
+      .tail { transform-origin: -83px 6px; animation: swish 1.12s ease-in-out infinite }
+      .fish { animation: leap 1.68s ease-in-out infinite }
+      .glow { animation: pulse 1.12s ease-in-out infinite }
+      .late { animation-delay: -.56s }
+    }
+    @keyframes chase {
+$path
+    }
+    @keyframes munch {
+      0%, 100% { transform: none; opacity: 1 }
+      1% { transform: scale(1.14) }
+      2.9% { transform: translateY(var(--lift)) scale(.26); opacity: 1 }
+      3%, 13% { transform: scale(0); opacity: 0 }
+      16% { transform: scale(1.12); opacity: 1 }
+      17.5% { transform: none }
+    }
+    @keyframes bound {
+      0%, 100% { transform: translateY(4px) rotate(-1deg) }
+      50% { transform: translateY(-6px) rotate(3deg) }
+    }
+    @keyframes stride {
+      0%, 100% { transform: rotate(33deg) }
+      50% { transform: rotate(-33deg) }
+    }
+    @keyframes swish {
+      0%, 100% { transform: rotate(-6deg) }
+      50% { transform: rotate(12deg) }
+    }
+    @keyframes leap {
+      0%, 100% { transform: translate(91px,-4px) rotate(14deg) }
+      50% { transform: translate(124px,-32px) rotate(-13deg) }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: .4 }
+      50% { opacity: 1 }
+    }
+  </style>
+  <defs>
+    <rect id="day" width="17" height="17" x="-8.5" y="-8.5" rx="4.5"/>
+    <path id="star" d="M0-13C1-5 4-1 11 0 4 1 1 5 0 13-1 5-4 1-11 0-4-1-1-5 0-13Z"/>
+  </defs>
+  <g class="base">
+$grid
+  </g>
+  <g>
+$snacks
+  </g>
+  <g class="race" transform="translate(496 104)" stroke-linejoin="round" stroke-linecap="round">
+    <g class="fish" transform="translate(104 -18)">
+      <path fill="#ffac75" stroke="#382858" stroke-width="3.8" d="M-12 0L-25-11Q-28-13-27-8L-25 0-27 9Q-27 13-23 10L-12 1C1 19 18 12 26 0Q9-24-12 0Z"/>
+      <path fill="none" stroke="#fff5d7" stroke-width="4" d="M1-6Q-3 0 1 6"/>
+      <circle cx="14" cy="-2" r="2.8" fill="#382858"/>
+      <use href="#star" x="30" y="-22" fill="#ffac62" class="glow"/>
+      <circle cx="40" cy="-6" r="3" fill="#ff8f77"/>
+    </g>
+    <g fill="#ffb44c">
+      <use href="#star" x="-149" y="-21" class="glow late"/>
+      <use href="#star" x="-114" y="34" class="glow"/>
+    </g>
+    <path class="trail" stroke-width="4" d="M-164 6H-136M-149 19H-123M-179 6H-175"/>
+    <g class="cat" fill="#fffdfb" stroke="#382858" stroke-width="4.8">
+      <!-- The far legs run half a stride behind the near pair. -->
+      <g transform="translate(-76 16)"><path class="leg back" fill="#e9ddf6" d="M-7-3L-11 23C-12 37 8 35 8 24L11 0Z"/></g>
+      <g transform="translate(-21 15)"><path class="leg" fill="#e9ddf6" d="M-10 2V23C-10 37 11 35 10 22L8 1Z"/></g>
+      <path class="tail" d="M-82 14C-109 23-136 2-130-27C-127-40-113-39-112-27Q-111-1-82-4Z"/>
+      <path d="M-19-19Q-97-39-98 9Q-98 34-69 34L-28 34Q1 33-5 9Z"/>
+      <g transform="translate(-79 19)"><path class="leg" d="M-11-2Q-13 9-19 16C-26 30-6 36 2 23Q10 12 10 4"/></g>
+      <g transform="translate(-26 22)"><path class="leg back" d="M-10 3Q-10 17 4 25C20 34 31 17 16 10L10 2"/></g>
+      <g transform="translate(-1 -12) rotate(6)">
+        <path d="M-46-10Q-49-44-41-44Q-35-45-19-31Q-3-35 16-31Q34-47 40-44Q46-42 46-11Q53-1 51 11Q50 36 4 36Q-53 38-52 9Q-53-1-46-10Z"/>
+        <path fill="#ffb1aa" stroke="none" d="M-40-19L-40-35L-26-26ZM24-27L38-36L39-19Z"/>
+        <path fill="none" stroke-width="4" d="M-49 7L-57 5M-49 14L-57 15M48 6L56 4M48 13L56 14"/>
+        <g fill="#382858" stroke="none">
+          <ellipse cx="-10" cy="4" rx="4.8" ry="6"/><ellipse cx="28" cy="4" rx="4.8" ry="6"/>
+          <path d="M2 13Q9 17 17 12C18 29 3 31 2 13Z"/>
+          <path fill="#ff928d" d="M5 20Q10 17 14 20Q10 28 5 20Z"/>
+          <ellipse fill="#ff928d" cx="-20" cy="14" rx="7" ry="4"/>
+          <ellipse fill="#ff928d" cx="36" cy="13" rx="7" ry="4"/>
+        </g>
+        <path stroke-width="3.8" fill="none" d="M-1 11Q2 16 9 11Q15 16 19 11M8 9H10"/>
+      </g>
+    </g>
+  </g>
+</svg>

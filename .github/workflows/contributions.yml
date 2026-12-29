@@ -1,0 +1,67 @@
+name: Refresh contribution calendar
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contributions.yml
+      - 'scripts/**'
+  schedule:
+    - cron: '27 16 * * *' # 00:27 in Beijing
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main' && github.repository == 'LvQingRui/LvQingRui'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Render the public GitHub calendar
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --connect-timeout 10 --max-time 30 \
+            https://github.com/users/LvQingRui/contributions \
+            --output "$RUNNER_TEMP/calendar.html"
+          python3 scripts/contributions.py < "$RUNNER_TEMP/calendar.html" > "$RUNNER_TEMP/contributions.svg"
+          python3 - "$RUNNER_TEMP/contributions.svg" <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+
+          root = ET.parse(sys.argv[1]).getroot()
+          if root.tag != "{http://www.w3.org/2000/svg}svg" or not len(root):
+              raise SystemExit("Expected a non-empty SVG")
+          PY
+
+      - name: Publish only the SVG to profile-activity
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin refs/heads/profile-activity > /dev/null; then
+            git fetch --no-tags --depth=1 origin refs/heads/profile-activity
+            git switch --create profile-activity FETCH_HEAD
+          elif [[ $? == 2 ]]; then
+            git switch --orphan profile-activity
+          else
+            echo "Could not check the remote branch" >&2
+            exit 1
+          fi
+          mv -T "$RUNNER_TEMP/contributions.svg" contributions.svg
+          git add -- contributions.svg
+          if git diff --cached --quiet -- contributions.svg; then
+            echo "Calendar unchanged"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Refresh contribution calendar"
+          git push origin HEAD:refs/heads/profile-activity
