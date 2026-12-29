@@ -1,19 +1,22 @@
-### Hi there 👋
+<img src="./assets/jeffery.svg" width="100%" alt="Hi, I’m Jeffery. Python / Kotlin / Lua">
 
+### 我做的项目
 
-[![My GitFut card](https://gitfut.com/LvQingRui.png?country=CN)](https://gitfut.com/LvQingRui?country=CN)
+<img src="./assets/travel.svg" align="left" width="46" alt="">
 
-<!--
-**LvQingRui/LvQingRui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**[旅行知识库](https://github.com/LvQingRui/Travel-Knowledge)** &nbsp; `LangGraph` `RAG`<br>
+从攻略里找答案，附上出处。
 
-Here are some ideas to get you started:
+<img src="./assets/finance.svg" align="left" width="46" alt="">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[金融问数](https://github.com/LvQingRui/finance-data)** &nbsp; `Python` `NL2SQL`<br>
+用自然语言查询金融数据。
+
+<img src="./assets/ritual.svg" align="left" width="46" alt="">
+
+**[仪式感](https://github.com/LvQingRui/Ritual)** &nbsp; `Kotlin` `Compose`<br>
+手环一键记录，手机看统计。
+
+---
+
+在我的 [Neovim](https://github.com/LvQingRui/.config) 里，`i` 上移，`h` 插入。

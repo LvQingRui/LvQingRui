@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Jeffery</title>
+  <desc id="desc">A white cat waves from behind a laptop, with a cup of coffee and a little houseplant. Python, Kotlin and Lua.</desc>
+  <style>
+    .paper { fill: #fff1e2 }
+    .sun { fill: #ffc091 }
+    .sky { fill: #ffdfc3 }
+    .ink { fill: #362756 }
+    .type { stroke: #362756 }
+    .sub { fill: #644f70 }
+    .accent { fill: #f07955 }
+    .desk { fill: #ffcfaa }
+    .edge { stroke: #e89972 }
+    .shade { fill: #e99a78 }
+    .steam { stroke: #fffdfa }
+    .glint { fill: #fffaf2 }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #25203e }
+      .sky { fill: #342b51 }
+      .sun { fill: #554172 }
+      .ink { fill: #fff2df }
+      .type { stroke: #fff2df }
+      .sub { fill: #e6d8f7 }
+      .accent { fill: #ffac79 }
+      .desk { fill: #735274 }
+      .edge { stroke: #bd8191 }
+      .shade { fill: #422e58 }
+      .steam { stroke: #ffddc2 }
+      .glint { fill: #ffda91 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .wave { transform-origin: 769px 269px; animation: wave 5s ease-in-out infinite }
+      .blink { transform-origin: 44px 5px; animation: blink 5s ease-in-out infinite }
+      .twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 3s ease-in-out infinite }
+      .steam { animation: float 3.5s ease-in-out infinite }
+      .delay { animation-delay: -1.6s }
+    }
+    @keyframes wave { 0%, 6%, 30%, 100% { transform: rotate(0) } 12%, 24% { transform: rotate(-7deg) } 18% { transform: rotate(5deg) } }
+    @keyframes blink { 0%, 65%, 70%, 100% { transform: scaleY(1) } 67.5% { transform: scaleY(.08) } }
+    @keyframes twinkle { 0%, 100% { transform: scale(.78) } 50% { transform: scale(1.08) } }
+    @keyframes float { 0%, 100% { transform: translateY(3px); opacity: .55 } 50% { transform: translateY(-6px); opacity: 1 } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="336" rx="28"/></clipPath>
+    <path id="spark" d="M0-18C2-5 5-2 15 0 5 2 2 5 0 18-2 5-5 2-15 0-5-2-2-5 0-18Z"/>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="2.1" class="glint"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)" stroke-linecap="round" stroke-linejoin="round">
+    <rect class="paper" width="1200" height="336"/>
+    <circle class="sky" cx="950" cy="291" r="354"/>
+    <circle class="sun" cx="933" cy="306" r="310"/>
+    <path fill="url(#dots)" opacity=".48" d="M625 302A308 308 0 0 1 805 26Q698 138 817 302ZM1065 32A308 308 0 0 1 1245 302H1060Q1143 140 1065 32Z"/>
+    <path class="desk" d="M555 282H1200V336H663Q595 324 555 282"/>
+    <path class="edge" stroke-width="3" d="M555 282H1200M531 282H540M617 309H654M1106 317H1151"/>
+    <ellipse class="shade" cx="904" cy="300" rx="250" ry="12" opacity=".65"/>
+    <!-- Hand-lettered greeting -->
+    <g transform="translate(78 99) scale(.85)">
+      <g class="type" stroke-width="14.5">
+        <path d="M0 0V62M45 0V62M0 30H45M70 21V62"/>
+        <path d="M95 56Q96 68 88 77" stroke-width="12"/>
+        <path d="M134 0V62"/>
+        <path d="M158-2Q158 8 153 15" stroke-width="12"/>
+        <path d="M180 21V62M180 39C180 14 213 12 213 37V62M213 39C213 13 246 13 246 37V62"/>
+        <path d="M286 51C292 69 325 69 325 43V0H299"/>
+        <path d="M379 58C361 70 342 59 342 42 342 15 379 10 381 40H344"/>
+        <path d="M406 62V16Q406-6 425-3M397 22H455M442 62V16Q442-6 461-3"/>
+        <path d="M505 58C487 70 468 59 468 42 468 15 505 10 507 40H470"/>
+        <path d="M528 21V62M528 43Q528 21 549 21M564 21L582 61M603 21L584 65Q578 82 566 82"/>
+      </g>
+      <circle cx="70" cy="-1" r="8.2" class="ink"/>
+      <circle cx="620" cy="58" r="9" class="accent"/>
+      <path class="accent" d="M278 87Q393 67 532 85C542 87 541 92 532 92Q397 86 279 98C267 99 265 90 278 87Z"/>
+    </g>
+    <g font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="32" font-weight="600" class="sub">
+      <text x="74" y="240">Python</text>
+      <text x="265" y="240">Kotlin</text>
+      <text x="456" y="240">Lua</text>
+      <path class="accent" d="M217 245L231 215H237L223 245ZM408 245L422 215H428L414 245Z"/>
+    </g>
+    <!-- Sparks and little rays -->
+    <g class="glint">
+      <use href="#spark" x="730" y="95" class="twinkle"/>
+      <use href="#spark" x="1043" y="123" class="twinkle delay"/>
+      <use href="#spark" x="1166" y="59" class="twinkle" transform="translate(292 15) scale(.75)"/>
+      <circle cx="697" cy="143" r="4"/><circle cx="1060" cy="76" r="4"/>
+      <circle cx="750" cy="46" r="3.5"/><circle cx="1015" cy="94" r="3"/>
+    </g>
+    <g class="accent">
+      <use href="#spark" x="575" y="57" class="twinkle delay"/>
+      <use href="#spark" x="93" y="65" transform="translate(-16 25) scale(.6)"/>
+      <circle cx="599" cy="73" r="4"/>
+    </g>
+    <!-- White cat -->
+    <g stroke="#372756" stroke-width="6.3">
+      <path fill="#fffdfb" d="M936 270C989 256 1025 293 1016 242C1006 201 1048 202 1046 250Q1047 310 948 294Z"/>
+      <path fill="#fffdfb" d="M774 283Q767 229 809 189L953 180Q993 198 998 282Z"/>
+      <g transform="translate(882 139) rotate(-7) scale(.99 .94)">
+        <path fill="#fffdfb" d="M-111-40C-118-67-118-104-103-106Q-81-110-49-78Q-12-88 37-79C53-99 78-116 90-110Q103-104 108-51Q129-28 126 17C124 74 91 98 14 100Q-126 108-126 17Q-127-18-111-40Z"/>
+        <path stroke="none" fill="#ffb3a8" d="M-99-54Q-108-93-99-92Q-82-89-67-73L-85-73L-80-68L-95-68L-90-63ZM55-76Q76-98 85-96Q93-89 95-65L83-74L84-68L73-77L72-71Z"/>
+        <path stroke-width="5" d="M-104-64Q-110-98-99-97Q-86-96-73-85M59-85Q88-114 92-89"/>
+        <path stroke-width="8" d="M-60 11Q-51-1-35 5"/>
+        <g fill="#372756" stroke="none">
+          <circle class="blink" cx="44" cy="5" r="12.6"/>
+          <path d="M-10 9Q-10 2 1 3Q14 3 12 10Q10 16 1 18Q-8 17-10 9"/>
+        </g>
+        <path d="M1 15V19C-1 30-11 30-16 25M1 19C5 29 15 30 20 23" stroke-width="6.6"/>
+        <g fill="#ff928d" stroke="none">
+          <ellipse cx="-64" cy="31" rx="17" ry="10" transform="rotate(-8 -64 31)"/>
+          <ellipse cx="65" cy="26" rx="17" ry="10" transform="rotate(-8 65 26)"/>
+        </g>
+        <path d="M-119 0L-135-5M-120 14L-136 15M117-2L133-7M118 12L135 11" stroke-width="5"/>
+      </g>
+      <g class="wave">
+        <path fill="#fffdfb" d="M796 253Q790 226 773 202C752 170 716 180 709 208Q703 232 745 276Q758 286 774 282"/>
+        <path fill="#ffaaa6" stroke="none" d="M726 228C721 213 744 207 753 217C764 228 754 236 747 233Q740 231 736 235Q728 237 726 228"/>
+        <g fill="#ffaaa6" stroke="none">
+          <ellipse cx="721" cy="212" rx="4.1" ry="5.5"/><ellipse cx="733" cy="202" rx="4.1" ry="5.5"/><ellipse cx="747" cy="202" rx="4.1" ry="5.5"/>
+        </g>
+      </g>
+      <!-- Laptop -->
+      <path fill="#b0a0df" d="M748 281H1011V287Q1010 301 995 301H765Q749 300 748 287Z"/>
+      <path fill="#d6ccff" d="M781 288L762 206Q759 193 772 193H966Q979 193 981 205L997 288Z"/>
+      <path stroke="#fff" stroke-width="4" opacity=".77" d="M786 278L770 206Q769 201 775 201H956"/>
+      <path fill="#c3b5ef" stroke="none" d="M898 285L968 199Q975 198 976 204L993 285Z"/>
+      <path stroke-width="7" d="M864 231L851 242L866 253M891 231L905 242L893 253M881 224L874 260"/>
+      <!-- Coffee mug -->
+      <g stroke-width="5.5" transform="translate(-10 0)">
+        <path d="M657 251C621 240 624 282 656 277" stroke-width="14"/>
+        <path d="M657 251C621 240 624 282 656 277" stroke="#fff9f1" stroke-width="4"/>
+        <path fill="#fff9f1" d="M649 239H714L712 276Q711 293 696 293H668Q652 293 651 276Z"/>
+        <path stroke="none" fill="#f1846e" d="M682 278C671 272 664 264 671 258Q678 254 682 261Q688 253 694 259C699 265 694 271 682 278"/>
+        <path class="steam" d="M670 222C680 210 661 209 671 196"/>
+        <path class="steam delay" d="M691 224C699 215 683 210 690 203"/>
+      </g>
+      <!-- Little potted plant -->
+      <g stroke-width="5.4">
+        <path fill="#80c7a6" d="M1105 240C1111 185 1135 171 1161 178C1167 202 1150 227 1105 240Z"/>
+        <path fill="#a5dbaf" d="M1101 241Q1066 206 1086 149Q1096 124 1114 145Q1145 185 1101 241Z"/>
+        <path fill="#76bba1" d="M1103 240C1060 233 1039 196 1057 181C1073 171 1098 191 1103 240Z"/>
+        <path stroke-width="4.3" d="M1102 248L1104 172M1104 238Q1088 206 1069 198M1104 239Q1127 209 1144 196"/>
+        <path fill="#f88665" d="M1064 239H1143L1136 283Q1135 292 1126 292H1082Q1072 292 1071 283Z"/>
+        <rect fill="#ffb076" x="1058" y="232" width="91" height="17" rx="6"/>
+        <path stroke="#ffdbac" stroke-width="5" d="M1080 259L1083 278"/>
+      </g>
+    </g>
+  </g>
+</svg>
