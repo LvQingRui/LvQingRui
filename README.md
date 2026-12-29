@@ -19,6 +19,8 @@
 **[仪式感](https://github.com/LvQingRui/Ritual)** &nbsp; `Kotlin` `Compose`<br>
 手环一键记录，手机看统计。
 
+<img src="./assets/room.gif" width="100%" alt="像素风程序员小屋，白猫戴着耳机敲代码，窗外的海湾从白天转入星夜">
+
 在我的 [Neovim](https://github.com/LvQingRui/.config) 里，`i` 上移，`h` 插入。
 
 <img src="https://raw.githubusercontent.com/LvQingRui/LvQingRui/profile-activity/contributions.svg" width="100%" alt="白猫追着小鱼跑过最近一年的 GitHub 贡献日历">
