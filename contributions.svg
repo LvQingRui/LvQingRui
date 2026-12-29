@@ -1,0 +1,571 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="204" viewBox="0 0 1200 204" role="img" aria-labelledby="title desc">
+  <title id="title">Jeffery’s contribution chase</title>
+  <desc id="desc">A white kitten chases a little fish across the GitHub contribution calendar for @LvQingRui. 2025-12-28 – 2026-12-29</desc>
+  <style>
+    .base { fill: #ebeef3 }
+    .l1 { fill: #99dfb9 }
+    .l2 { fill: #51c795 }
+    .l3 { fill: #23a67f }
+    .l4 { fill: #17795f }
+    .trail { stroke: #a991cb }
+    @media (prefers-color-scheme: dark) {
+      .base { fill: #262638 }
+      .l1 { fill: #276b5b }
+      .l2 { fill: #32a77c }
+      .l3 { fill: #51d69d }
+      .l4 { fill: #9ceec3 }
+      .trail { stroke: #c5abe8 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .race { animation: chase 12s linear -5.4s infinite }
+      .snack { animation: munch 12s linear infinite }
+      .cat { animation: bound .56s ease-in-out infinite }
+      .leg { animation: stride .56s ease-in-out infinite }
+      .back { animation-delay: -.28s }
+      .tail { transform-origin: -83px 6px; animation: swish 1.12s ease-in-out infinite }
+      .fish { animation: leap 1.68s ease-in-out infinite }
+      .glow { animation: pulse 1.12s ease-in-out infinite }
+      .late { animation-delay: -.56s }
+    }
+    @keyframes chase {
+      0% { transform: translate(-184.0px,103px) }
+      2% { transform: translate(-152.6px,111px) }
+      4% { transform: translate(-121.3px,118px) }
+      6% { transform: translate(-89.9px,123px) }
+      8% { transform: translate(-58.6px,125px) }
+      10% { transform: translate(-27.2px,124px) }
+      12% { transform: translate(4.2px,120px) }
+      14% { transform: translate(35.5px,114px) }
+      16% { transform: translate(66.9px,106px) }
+      18% { transform: translate(98.2px,98px) }
+      20% { transform: translate(129.6px,90px) }
+      22% { transform: translate(161.0px,84px) }
+      24% { transform: translate(192.3px,81px) }
+      26% { transform: translate(223.7px,81px) }
+      28% { transform: translate(255.0px,84px) }
+      30% { transform: translate(286.4px,90px) }
+      32% { transform: translate(317.8px,98px) }
+      34% { transform: translate(349.1px,106px) }
+      36% { transform: translate(380.5px,114px) }
+      38% { transform: translate(411.8px,120px) }
+      40% { transform: translate(443.2px,124px) }
+      42% { transform: translate(474.6px,125px) }
+      44% { transform: translate(505.9px,123px) }
+      46% { transform: translate(537.3px,118px) }
+      48% { transform: translate(568.6px,111px) }
+      50% { transform: translate(600.0px,103px) }
+      52% { transform: translate(631.4px,95px) }
+      54% { transform: translate(662.7px,88px) }
+      56% { transform: translate(694.1px,83px) }
+      58% { transform: translate(725.4px,81px) }
+      60% { transform: translate(756.8px,82px) }
+      62% { transform: translate(788.2px,86px) }
+      64% { transform: translate(819.5px,92px) }
+      66% { transform: translate(850.9px,100px) }
+      68% { transform: translate(882.2px,108px) }
+      70% { transform: translate(913.6px,116px) }
+      72% { transform: translate(945.0px,122px) }
+      74% { transform: translate(976.3px,125px) }
+      76% { transform: translate(1007.7px,125px) }
+      78% { transform: translate(1039.0px,122px) }
+      80% { transform: translate(1070.4px,116px) }
+      82% { transform: translate(1101.8px,108px) }
+      84% { transform: translate(1133.1px,100px) }
+      86% { transform: translate(1164.5px,92px) }
+      88% { transform: translate(1195.8px,86px) }
+      90% { transform: translate(1227.2px,82px) }
+      92% { transform: translate(1258.6px,81px) }
+      94% { transform: translate(1289.9px,83px) }
+      96% { transform: translate(1321.3px,88px) }
+      98% { transform: translate(1352.6px,95px) }
+      100% { transform: translate(1384.0px,103px) }
+    }
+    @keyframes munch {
+      0%, 100% { transform: none; opacity: 1 }
+      1% { transform: scale(1.14) }
+      2.9% { transform: translateY(var(--lift)) scale(.26); opacity: 1 }
+      3%, 13% { transform: scale(0); opacity: 0 }
+      16% { transform: scale(1.12); opacity: 1 }
+      17.5% { transform: none }
+    }
+    @keyframes bound {
+      0%, 100% { transform: translateY(4px) rotate(-1deg) }
+      50% { transform: translateY(-6px) rotate(3deg) }
+    }
+    @keyframes stride {
+      0%, 100% { transform: rotate(33deg) }
+      50% { transform: rotate(-33deg) }
+    }
+    @keyframes swish {
+      0%, 100% { transform: rotate(-6deg) }
+      50% { transform: rotate(12deg) }
+    }
+    @keyframes leap {
+      0%, 100% { transform: translate(91px,-4px) rotate(14deg) }
+      50% { transform: translate(124px,-32px) rotate(-13deg) }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: .4 }
+      50% { opacity: 1 }
+    }
+  </style>
+  <defs>
+    <rect id="day" width="17" height="17" x="-8.5" y="-8.5" rx="4.5"/>
+    <path id="star" d="M0-13C1-5 4-1 11 0 4 1 1 5 0 13-1 5-4 1-11 0-4-1-1-5 0-13Z"/>
+  </defs>
+  <g class="base">
+    <use href="#day" x="28" y="36"/>
+    <use href="#day" x="28" y="58"/>
+    <use href="#day" x="28" y="80"/>
+    <use href="#day" x="28" y="102"/>
+    <use href="#day" x="28" y="124"/>
+    <use href="#day" x="28" y="146"/>
+    <use href="#day" x="28" y="168"/>
+    <use href="#day" x="50" y="36"/>
+    <use href="#day" x="50" y="58"/>
+    <use href="#day" x="50" y="80"/>
+    <use href="#day" x="50" y="102"/>
+    <use href="#day" x="50" y="124"/>
+    <use href="#day" x="50" y="146"/>
+    <use href="#day" x="50" y="168"/>
+    <use href="#day" x="72" y="36"/>
+    <use href="#day" x="72" y="58"/>
+    <use href="#day" x="72" y="80"/>
+    <use href="#day" x="72" y="102"/>
+    <use href="#day" x="72" y="124"/>
+    <use href="#day" x="72" y="146"/>
+    <use href="#day" x="72" y="168"/>
+    <use href="#day" x="94" y="36"/>
+    <use href="#day" x="94" y="58"/>
+    <use href="#day" x="94" y="80"/>
+    <use href="#day" x="94" y="102"/>
+    <use href="#day" x="94" y="124"/>
+    <use href="#day" x="94" y="146"/>
+    <use href="#day" x="94" y="168"/>
+    <use href="#day" x="116" y="36"/>
+    <use href="#day" x="116" y="58"/>
+    <use href="#day" x="116" y="80"/>
+    <use href="#day" x="116" y="102"/>
+    <use href="#day" x="116" y="124"/>
+    <use href="#day" x="116" y="146"/>
+    <use href="#day" x="116" y="168"/>
+    <use href="#day" x="138" y="36"/>
+    <use href="#day" x="138" y="58"/>
+    <use href="#day" x="138" y="80"/>
+    <use href="#day" x="138" y="102"/>
+    <use href="#day" x="138" y="124"/>
+    <use href="#day" x="138" y="146"/>
+    <use href="#day" x="138" y="168"/>
+    <use href="#day" x="160" y="36"/>
+    <use href="#day" x="160" y="58"/>
+    <use href="#day" x="160" y="80"/>
+    <use href="#day" x="160" y="102"/>
+    <use href="#day" x="160" y="124"/>
+    <use href="#day" x="160" y="146"/>
+    <use href="#day" x="160" y="168"/>
+    <use href="#day" x="182" y="36"/>
+    <use href="#day" x="182" y="58"/>
+    <use href="#day" x="182" y="80"/>
+    <use href="#day" x="182" y="102"/>
+    <use href="#day" x="182" y="124"/>
+    <use href="#day" x="182" y="146"/>
+    <use href="#day" x="182" y="168"/>
+    <use href="#day" x="204" y="36"/>
+    <use href="#day" x="204" y="58"/>
+    <use href="#day" x="204" y="80"/>
+    <use href="#day" x="204" y="102"/>
+    <use href="#day" x="204" y="124"/>
+    <use href="#day" x="204" y="146"/>
+    <use href="#day" x="204" y="168"/>
+    <use href="#day" x="226" y="36"/>
+    <use href="#day" x="226" y="58"/>
+    <use href="#day" x="226" y="80"/>
+    <use href="#day" x="226" y="102"/>
+    <use href="#day" x="226" y="124"/>
+    <use href="#day" x="226" y="146"/>
+    <use href="#day" x="226" y="168"/>
+    <use href="#day" x="248" y="36"/>
+    <use href="#day" x="248" y="58"/>
+    <use href="#day" x="248" y="80"/>
+    <use href="#day" x="248" y="102"/>
+    <use href="#day" x="248" y="124"/>
+    <use href="#day" x="248" y="146"/>
+    <use href="#day" x="248" y="168"/>
+    <use href="#day" x="270" y="36"/>
+    <use href="#day" x="270" y="58"/>
+    <use href="#day" x="270" y="80"/>
+    <use href="#day" x="270" y="102"/>
+    <use href="#day" x="270" y="124"/>
+    <use href="#day" x="270" y="146"/>
+    <use href="#day" x="270" y="168"/>
+    <use href="#day" x="292" y="36"/>
+    <use href="#day" x="292" y="58"/>
+    <use href="#day" x="292" y="80"/>
+    <use href="#day" x="292" y="102"/>
+    <use href="#day" x="292" y="124"/>
+    <use href="#day" x="292" y="146"/>
+    <use href="#day" x="292" y="168"/>
+    <use href="#day" x="314" y="36"/>
+    <use href="#day" x="314" y="58"/>
+    <use href="#day" x="314" y="80"/>
+    <use href="#day" x="314" y="102"/>
+    <use href="#day" x="314" y="124"/>
+    <use href="#day" x="314" y="146"/>
+    <use href="#day" x="314" y="168"/>
+    <use href="#day" x="336" y="36"/>
+    <use href="#day" x="336" y="58"/>
+    <use href="#day" x="336" y="80"/>
+    <use href="#day" x="336" y="102"/>
+    <use href="#day" x="336" y="124"/>
+    <use href="#day" x="336" y="146"/>
+    <use href="#day" x="336" y="168"/>
+    <use href="#day" x="358" y="36"/>
+    <use href="#day" x="358" y="58"/>
+    <use href="#day" x="358" y="80"/>
+    <use href="#day" x="358" y="102"/>
+    <use href="#day" x="358" y="124"/>
+    <use href="#day" x="358" y="146"/>
+    <use href="#day" x="358" y="168"/>
+    <use href="#day" x="380" y="36"/>
+    <use href="#day" x="380" y="58"/>
+    <use href="#day" x="380" y="80"/>
+    <use href="#day" x="380" y="102"/>
+    <use href="#day" x="380" y="124"/>
+    <use href="#day" x="380" y="146"/>
+    <use href="#day" x="380" y="168"/>
+    <use href="#day" x="402" y="36"/>
+    <use href="#day" x="402" y="58"/>
+    <use href="#day" x="402" y="80"/>
+    <use href="#day" x="402" y="102"/>
+    <use href="#day" x="402" y="124"/>
+    <use href="#day" x="402" y="146"/>
+    <use href="#day" x="402" y="168"/>
+    <use href="#day" x="424" y="36"/>
+    <use href="#day" x="424" y="58"/>
+    <use href="#day" x="424" y="80"/>
+    <use href="#day" x="424" y="102"/>
+    <use href="#day" x="424" y="124"/>
+    <use href="#day" x="424" y="146"/>
+    <use href="#day" x="424" y="168"/>
+    <use href="#day" x="446" y="36"/>
+    <use href="#day" x="446" y="58"/>
+    <use href="#day" x="446" y="80"/>
+    <use href="#day" x="446" y="102"/>
+    <use href="#day" x="446" y="124"/>
+    <use href="#day" x="446" y="146"/>
+    <use href="#day" x="446" y="168"/>
+    <use href="#day" x="468" y="36"/>
+    <use href="#day" x="468" y="58"/>
+    <use href="#day" x="468" y="80"/>
+    <use href="#day" x="468" y="102"/>
+    <use href="#day" x="468" y="124"/>
+    <use href="#day" x="468" y="146"/>
+    <use href="#day" x="468" y="168"/>
+    <use href="#day" x="490" y="36"/>
+    <use href="#day" x="490" y="58"/>
+    <use href="#day" x="490" y="80"/>
+    <use href="#day" x="490" y="102"/>
+    <use href="#day" x="490" y="124"/>
+    <use href="#day" x="490" y="146"/>
+    <use href="#day" x="490" y="168"/>
+    <use href="#day" x="512" y="36"/>
+    <use href="#day" x="512" y="58"/>
+    <use href="#day" x="512" y="80"/>
+    <use href="#day" x="512" y="102"/>
+    <use href="#day" x="512" y="124"/>
+    <use href="#day" x="512" y="146"/>
+    <use href="#day" x="512" y="168"/>
+    <use href="#day" x="534" y="36"/>
+    <use href="#day" x="534" y="58"/>
+    <use href="#day" x="534" y="80"/>
+    <use href="#day" x="534" y="102"/>
+    <use href="#day" x="534" y="124"/>
+    <use href="#day" x="534" y="146"/>
+    <use href="#day" x="534" y="168"/>
+    <use href="#day" x="556" y="36"/>
+    <use href="#day" x="556" y="58"/>
+    <use href="#day" x="556" y="80"/>
+    <use href="#day" x="556" y="102"/>
+    <use href="#day" x="556" y="124"/>
+    <use href="#day" x="556" y="146"/>
+    <use href="#day" x="556" y="168"/>
+    <use href="#day" x="578" y="36"/>
+    <use href="#day" x="578" y="58"/>
+    <use href="#day" x="578" y="80"/>
+    <use href="#day" x="578" y="102"/>
+    <use href="#day" x="578" y="124"/>
+    <use href="#day" x="578" y="146"/>
+    <use href="#day" x="578" y="168"/>
+    <use href="#day" x="600" y="36"/>
+    <use href="#day" x="600" y="58"/>
+    <use href="#day" x="600" y="80"/>
+    <use href="#day" x="600" y="102"/>
+    <use href="#day" x="600" y="124"/>
+    <use href="#day" x="600" y="146"/>
+    <use href="#day" x="600" y="168"/>
+    <use href="#day" x="622" y="36"/>
+    <use href="#day" x="622" y="58"/>
+    <use href="#day" x="622" y="80"/>
+    <use href="#day" x="622" y="102"/>
+    <use href="#day" x="622" y="124"/>
+    <use href="#day" x="622" y="146"/>
+    <use href="#day" x="622" y="168"/>
+    <use href="#day" x="644" y="36"/>
+    <use href="#day" x="644" y="58"/>
+    <use href="#day" x="644" y="80"/>
+    <use href="#day" x="644" y="102"/>
+    <use href="#day" x="644" y="124"/>
+    <use href="#day" x="644" y="146"/>
+    <use href="#day" x="644" y="168"/>
+    <use href="#day" x="666" y="36"/>
+    <use href="#day" x="666" y="58"/>
+    <use href="#day" x="666" y="80"/>
+    <use href="#day" x="666" y="102"/>
+    <use href="#day" x="666" y="124"/>
+    <use href="#day" x="666" y="146"/>
+    <use href="#day" x="666" y="168"/>
+    <use href="#day" x="688" y="36"/>
+    <use href="#day" x="688" y="58"/>
+    <use href="#day" x="688" y="80"/>
+    <use href="#day" x="688" y="102"/>
+    <use href="#day" x="688" y="124"/>
+    <use href="#day" x="688" y="146"/>
+    <use href="#day" x="688" y="168"/>
+    <use href="#day" x="710" y="36"/>
+    <use href="#day" x="710" y="58"/>
+    <use href="#day" x="710" y="80"/>
+    <use href="#day" x="710" y="102"/>
+    <use href="#day" x="710" y="124"/>
+    <use href="#day" x="710" y="146"/>
+    <use href="#day" x="710" y="168"/>
+    <use href="#day" x="732" y="36"/>
+    <use href="#day" x="732" y="58"/>
+    <use href="#day" x="732" y="80"/>
+    <use href="#day" x="732" y="102"/>
+    <use href="#day" x="732" y="124"/>
+    <use href="#day" x="732" y="146"/>
+    <use href="#day" x="732" y="168"/>
+    <use href="#day" x="754" y="36"/>
+    <use href="#day" x="754" y="58"/>
+    <use href="#day" x="754" y="80"/>
+    <use href="#day" x="754" y="102"/>
+    <use href="#day" x="754" y="124"/>
+    <use href="#day" x="754" y="146"/>
+    <use href="#day" x="754" y="168"/>
+    <use href="#day" x="776" y="36"/>
+    <use href="#day" x="776" y="58"/>
+    <use href="#day" x="776" y="80"/>
+    <use href="#day" x="776" y="102"/>
+    <use href="#day" x="776" y="124"/>
+    <use href="#day" x="776" y="146"/>
+    <use href="#day" x="776" y="168"/>
+    <use href="#day" x="798" y="36"/>
+    <use href="#day" x="798" y="58"/>
+    <use href="#day" x="798" y="80"/>
+    <use href="#day" x="798" y="102"/>
+    <use href="#day" x="798" y="124"/>
+    <use href="#day" x="798" y="146"/>
+    <use href="#day" x="798" y="168"/>
+    <use href="#day" x="820" y="36"/>
+    <use href="#day" x="820" y="58"/>
+    <use href="#day" x="820" y="80"/>
+    <use href="#day" x="820" y="102"/>
+    <use href="#day" x="820" y="124"/>
+    <use href="#day" x="820" y="146"/>
+    <use href="#day" x="820" y="168"/>
+    <use href="#day" x="842" y="36"/>
+    <use href="#day" x="842" y="58"/>
+    <use href="#day" x="842" y="80"/>
+    <use href="#day" x="842" y="102"/>
+    <use href="#day" x="842" y="124"/>
+    <use href="#day" x="842" y="146"/>
+    <use href="#day" x="842" y="168"/>
+    <use href="#day" x="864" y="36"/>
+    <use href="#day" x="864" y="58"/>
+    <use href="#day" x="864" y="80"/>
+    <use href="#day" x="864" y="102"/>
+    <use href="#day" x="864" y="124"/>
+    <use href="#day" x="864" y="146"/>
+    <use href="#day" x="864" y="168"/>
+    <use href="#day" x="886" y="36"/>
+    <use href="#day" x="886" y="58"/>
+    <use href="#day" x="886" y="80"/>
+    <use href="#day" x="886" y="102"/>
+    <use href="#day" x="886" y="124"/>
+    <use href="#day" x="886" y="146"/>
+    <use href="#day" x="886" y="168"/>
+    <use href="#day" x="908" y="36"/>
+    <use href="#day" x="908" y="58"/>
+    <use href="#day" x="908" y="80"/>
+    <use href="#day" x="908" y="102"/>
+    <use href="#day" x="908" y="124"/>
+    <use href="#day" x="908" y="146"/>
+    <use href="#day" x="908" y="168"/>
+    <use href="#day" x="930" y="36"/>
+    <use href="#day" x="930" y="58"/>
+    <use href="#day" x="930" y="80"/>
+    <use href="#day" x="930" y="102"/>
+    <use href="#day" x="930" y="124"/>
+    <use href="#day" x="930" y="146"/>
+    <use href="#day" x="930" y="168"/>
+    <use href="#day" x="952" y="36"/>
+    <use href="#day" x="952" y="58"/>
+    <use href="#day" x="952" y="80"/>
+    <use href="#day" x="952" y="102"/>
+    <use href="#day" x="952" y="124"/>
+    <use href="#day" x="952" y="146"/>
+    <use href="#day" x="952" y="168"/>
+    <use href="#day" x="974" y="36"/>
+    <use href="#day" x="974" y="58"/>
+    <use href="#day" x="974" y="80"/>
+    <use href="#day" x="974" y="102"/>
+    <use href="#day" x="974" y="124"/>
+    <use href="#day" x="974" y="146"/>
+    <use href="#day" x="974" y="168"/>
+    <use href="#day" x="996" y="36"/>
+    <use href="#day" x="996" y="58"/>
+    <use href="#day" x="996" y="80"/>
+    <use href="#day" x="996" y="102"/>
+    <use href="#day" x="996" y="124"/>
+    <use href="#day" x="996" y="146"/>
+    <use href="#day" x="996" y="168"/>
+    <use href="#day" x="1018" y="36"/>
+    <use href="#day" x="1018" y="58"/>
+    <use href="#day" x="1018" y="80"/>
+    <use href="#day" x="1018" y="102"/>
+    <use href="#day" x="1018" y="124"/>
+    <use href="#day" x="1018" y="146"/>
+    <use href="#day" x="1018" y="168"/>
+    <use href="#day" x="1040" y="36"/>
+    <use href="#day" x="1040" y="58"/>
+    <use href="#day" x="1040" y="80"/>
+    <use href="#day" x="1040" y="102"/>
+    <use href="#day" x="1040" y="124"/>
+    <use href="#day" x="1040" y="146"/>
+    <use href="#day" x="1040" y="168"/>
+    <use href="#day" x="1062" y="36"/>
+    <use href="#day" x="1062" y="58"/>
+    <use href="#day" x="1062" y="80"/>
+    <use href="#day" x="1062" y="102"/>
+    <use href="#day" x="1062" y="124"/>
+    <use href="#day" x="1062" y="146"/>
+    <use href="#day" x="1062" y="168"/>
+    <use href="#day" x="1084" y="36"/>
+    <use href="#day" x="1084" y="58"/>
+    <use href="#day" x="1084" y="80"/>
+    <use href="#day" x="1084" y="102"/>
+    <use href="#day" x="1084" y="124"/>
+    <use href="#day" x="1084" y="146"/>
+    <use href="#day" x="1084" y="168"/>
+    <use href="#day" x="1106" y="36"/>
+    <use href="#day" x="1106" y="58"/>
+    <use href="#day" x="1106" y="80"/>
+    <use href="#day" x="1106" y="102"/>
+    <use href="#day" x="1106" y="124"/>
+    <use href="#day" x="1106" y="146"/>
+    <use href="#day" x="1106" y="168"/>
+    <use href="#day" x="1128" y="36"/>
+    <use href="#day" x="1128" y="58"/>
+    <use href="#day" x="1128" y="80"/>
+    <use href="#day" x="1128" y="102"/>
+    <use href="#day" x="1128" y="124"/>
+    <use href="#day" x="1128" y="146"/>
+    <use href="#day" x="1128" y="168"/>
+    <use href="#day" x="1150" y="36"/>
+    <use href="#day" x="1150" y="58"/>
+    <use href="#day" x="1150" y="80"/>
+    <use href="#day" x="1150" y="102"/>
+    <use href="#day" x="1150" y="124"/>
+    <use href="#day" x="1150" y="146"/>
+    <use href="#day" x="1150" y="168"/>
+    <use href="#day" x="1172" y="36"/>
+    <use href="#day" x="1172" y="58"/>
+    <use href="#day" x="1172" y="80"/>
+  </g>
+  <g>
+    <g transform="translate(50 102)"><use href="#day" class="snack l4" style="--lift:15px;animation-delay:-4.018s"/></g>
+    <g transform="translate(50 124)"><use href="#day" class="snack l1" style="--lift:-7px;animation-delay:-4.018s"/></g>
+    <g transform="translate(50 146)"><use href="#day" class="snack l2" style="--lift:-29px;animation-delay:-4.018s"/></g>
+    <g transform="translate(50 168)"><use href="#day" class="snack l1" style="--lift:-51px;animation-delay:-4.018s"/></g>
+    <g transform="translate(72 36)"><use href="#day" class="snack l1" style="--lift:76px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 58)"><use href="#day" class="snack l1" style="--lift:54px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 80)"><use href="#day" class="snack l1" style="--lift:32px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 102)"><use href="#day" class="snack l2" style="--lift:10px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 124)"><use href="#day" class="snack l1" style="--lift:-12px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 146)"><use href="#day" class="snack l4" style="--lift:-34px;animation-delay:-3.850s"/></g>
+    <g transform="translate(72 168)"><use href="#day" class="snack l1" style="--lift:-56px;animation-delay:-3.850s"/></g>
+    <g transform="translate(94 36)"><use href="#day" class="snack l1" style="--lift:70px;animation-delay:-3.682s"/></g>
+    <g transform="translate(94 58)"><use href="#day" class="snack l3" style="--lift:48px;animation-delay:-3.682s"/></g>
+    <g transform="translate(94 80)"><use href="#day" class="snack l1" style="--lift:26px;animation-delay:-3.682s"/></g>
+    <g transform="translate(94 102)"><use href="#day" class="snack l1" style="--lift:4px;animation-delay:-3.682s"/></g>
+    <g transform="translate(94 124)"><use href="#day" class="snack l1" style="--lift:-18px;animation-delay:-3.682s"/></g>
+    <g transform="translate(94 146)"><use href="#day" class="snack l1" style="--lift:-40px;animation-delay:-3.682s"/></g>
+    <g transform="translate(94 168)"><use href="#day" class="snack l1" style="--lift:-62px;animation-delay:-3.682s"/></g>
+    <g transform="translate(116 36)"><use href="#day" class="snack l1" style="--lift:64px;animation-delay:-3.513s"/></g>
+    <g transform="translate(116 58)"><use href="#day" class="snack l1" style="--lift:42px;animation-delay:-3.513s"/></g>
+    <g transform="translate(116 80)"><use href="#day" class="snack l1" style="--lift:20px;animation-delay:-3.513s"/></g>
+    <g transform="translate(116 102)"><use href="#day" class="snack l1" style="--lift:-2px;animation-delay:-3.513s"/></g>
+    <g transform="translate(116 124)"><use href="#day" class="snack l1" style="--lift:-24px;animation-delay:-3.513s"/></g>
+    <g transform="translate(116 146)"><use href="#day" class="snack l1" style="--lift:-46px;animation-delay:-3.513s"/></g>
+    <g transform="translate(116 168)"><use href="#day" class="snack l1" style="--lift:-68px;animation-delay:-3.513s"/></g>
+    <g transform="translate(138 36)"><use href="#day" class="snack l1" style="--lift:59px;animation-delay:-3.345s"/></g>
+    <g transform="translate(138 58)"><use href="#day" class="snack l1" style="--lift:37px;animation-delay:-3.345s"/></g>
+    <g transform="translate(138 80)"><use href="#day" class="snack l1" style="--lift:15px;animation-delay:-3.345s"/></g>
+    <g transform="translate(138 102)"><use href="#day" class="snack l1" style="--lift:-7px;animation-delay:-3.345s"/></g>
+    <g transform="translate(138 124)"><use href="#day" class="snack l1" style="--lift:-29px;animation-delay:-3.345s"/></g>
+    <g transform="translate(138 146)"><use href="#day" class="snack l1" style="--lift:-51px;animation-delay:-3.345s"/></g>
+    <g transform="translate(226 102)"><use href="#day" class="snack l1" style="--lift:-16px;animation-delay:-2.671s"/></g>
+    <g transform="translate(248 58)"><use href="#day" class="snack l3" style="--lift:30px;animation-delay:-2.503s"/></g>
+    <g transform="translate(248 124)"><use href="#day" class="snack l1" style="--lift:-36px;animation-delay:-2.503s"/></g>
+    <g transform="translate(248 146)"><use href="#day" class="snack l1" style="--lift:-58px;animation-delay:-2.503s"/></g>
+    <g transform="translate(248 168)"><use href="#day" class="snack l1" style="--lift:-80px;animation-delay:-2.503s"/></g>
+    <g transform="translate(270 36)"><use href="#day" class="snack l1" style="--lift:54px;animation-delay:-2.335s"/></g>
+    <g transform="translate(314 36)"><use href="#day" class="snack l1" style="--lift:64px;animation-delay:-1.998s"/></g>
+    <g transform="translate(314 58)"><use href="#day" class="snack l1" style="--lift:42px;animation-delay:-1.998s"/></g>
+    <g transform="translate(336 102)"><use href="#day" class="snack l1" style="--lift:3px;animation-delay:-1.830s"/></g>
+    <g transform="translate(336 124)"><use href="#day" class="snack l2" style="--lift:-19px;animation-delay:-1.830s"/></g>
+    <g transform="translate(336 168)"><use href="#day" class="snack l1" style="--lift:-63px;animation-delay:-1.830s"/></g>
+    <g transform="translate(556 58)"><use href="#day" class="snack l3" style="--lift:63px;animation-delay:-0.146s"/></g>
+    <g transform="translate(578 124)"><use href="#day" class="snack l2" style="--lift:-8px;animation-delay:0.022s"/></g>
+    <g transform="translate(600 102)"><use href="#day" class="snack l1" style="--lift:8px;animation-delay:0.191s"/></g>
+    <g transform="translate(666 36)"><use href="#day" class="snack l1" style="--lift:58px;animation-delay:0.696s"/></g>
+    <g transform="translate(666 58)"><use href="#day" class="snack l1" style="--lift:36px;animation-delay:0.696s"/></g>
+    <g transform="translate(1172 80)"><use href="#day" class="snack l4" style="--lift:18px;animation-delay:4.568s"/></g>
+  </g>
+  <g class="race" transform="translate(496 104)" stroke-linejoin="round" stroke-linecap="round">
+    <g class="fish" transform="translate(104 -18)">
+      <path fill="#ffac75" stroke="#382858" stroke-width="3.8" d="M-12 0L-25-11Q-28-13-27-8L-25 0-27 9Q-27 13-23 10L-12 1C1 19 18 12 26 0Q9-24-12 0Z"/>
+      <path fill="none" stroke="#fff5d7" stroke-width="4" d="M1-6Q-3 0 1 6"/>
+      <circle cx="14" cy="-2" r="2.8" fill="#382858"/>
+      <use href="#star" x="30" y="-22" fill="#ffac62" class="glow"/>
+      <circle cx="40" cy="-6" r="3" fill="#ff8f77"/>
+    </g>
+    <g fill="#ffb44c">
+      <use href="#star" x="-149" y="-21" class="glow late"/>
+      <use href="#star" x="-114" y="34" class="glow"/>
+    </g>
+    <path class="trail" stroke-width="4" d="M-164 6H-136M-149 19H-123M-179 6H-175"/>
+    <g class="cat" fill="#fffdfb" stroke="#382858" stroke-width="4.8">
+      <!-- The far legs run half a stride behind the near pair. -->
+      <g transform="translate(-76 16)"><path class="leg back" fill="#e9ddf6" d="M-7-3L-11 23C-12 37 8 35 8 24L11 0Z"/></g>
+      <g transform="translate(-21 15)"><path class="leg" fill="#e9ddf6" d="M-10 2V23C-10 37 11 35 10 22L8 1Z"/></g>
+      <path class="tail" d="M-82 14C-109 23-136 2-130-27C-127-40-113-39-112-27Q-111-1-82-4Z"/>
+      <path d="M-19-19Q-97-39-98 9Q-98 34-69 34L-28 34Q1 33-5 9Z"/>
+      <g transform="translate(-79 19)"><path class="leg" d="M-11-2Q-13 9-19 16C-26 30-6 36 2 23Q10 12 10 4"/></g>
+      <g transform="translate(-26 22)"><path class="leg back" d="M-10 3Q-10 17 4 25C20 34 31 17 16 10L10 2"/></g>
+      <g transform="translate(-1 -12) rotate(6)">
+        <path d="M-46-10Q-49-44-41-44Q-35-45-19-31Q-3-35 16-31Q34-47 40-44Q46-42 46-11Q53-1 51 11Q50 36 4 36Q-53 38-52 9Q-53-1-46-10Z"/>
+        <path fill="#ffb1aa" stroke="none" d="M-40-19L-40-35L-26-26ZM24-27L38-36L39-19Z"/>
+        <path fill="none" stroke-width="4" d="M-49 7L-57 5M-49 14L-57 15M48 6L56 4M48 13L56 14"/>
+        <g fill="#382858" stroke="none">
+          <ellipse cx="-10" cy="4" rx="4.8" ry="6"/><ellipse cx="28" cy="4" rx="4.8" ry="6"/>
+          <path d="M2 13Q9 17 17 12C18 29 3 31 2 13Z"/>
+          <path fill="#ff928d" d="M5 20Q10 17 14 20Q10 28 5 20Z"/>
+          <ellipse fill="#ff928d" cx="-20" cy="14" rx="7" ry="4"/>
+          <ellipse fill="#ff928d" cx="36" cy="13" rx="7" ry="4"/>
+        </g>
+        <path stroke-width="3.8" fill="none" d="M-1 11Q2 16 9 11Q15 16 19 11M8 9H10"/>
+      </g>
+    </g>
+  </g>
+</svg>
