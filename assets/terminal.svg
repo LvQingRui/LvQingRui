@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="462" viewBox="0 0 1200 462" role="img" aria-labelledby="termTitle termDesc">
+  <title id="termTitle">kitty — whoami</title>
+  <desc id="termDesc">Jeffery (@LvQingRui) · AI Agents / RAG / Backend · Python / Kotlin / Lua · Neovim · Kitty + tmux · macOS / Ubuntu · Strive to be a Power User</desc>
+  <style>
+    .block1, .block2 { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      .line1 { animation: type1 16s steps(6, end) infinite }
+      .block1 { animation: hide1 16s steps(1, end) infinite }
+      .line2 { animation: type2 16s steps(17, end) infinite }
+      .block2 { animation: hide2 16s steps(1, end) infinite }
+      .identity { animation: identity 16s steps(1, end) infinite }
+      .second { animation: second 16s steps(1, end) infinite }
+      .row0 { animation: row0 16s steps(1, end) infinite }
+      .row1 { animation: row1 16s steps(1, end) infinite }
+      .row2 { animation: row2 16s steps(1, end) infinite }
+      .row3 { animation: row3 16s steps(1, end) infinite }
+      .row4 { animation: row4 16s steps(1, end) infinite }
+      .row5 { animation: row5 16s steps(1, end) infinite }
+      .ready { animation: ready 16s steps(1, end) infinite }
+      .blink { animation: blink 1s step-end infinite }
+    }
+    @keyframes type1 { 0%, 1.6% { transform: translateX(-102px) } 5.9%, 100% { transform: translateX(0) } }
+    @keyframes hide1 { 0% { opacity:1 } 6.9%, 100% { opacity:0 } }
+    @keyframes type2 { 0%, 9.5% { transform: translateX(-289px) } 16.5%, 100% { transform: translateX(0) } }
+    @keyframes hide2 { 0% { opacity:1 } 17.5%, 100% { opacity:0 } }
+    @keyframes identity { 0% { opacity:0 } 6.9%, 100% { opacity:1 } }
+    @keyframes second { 0% { opacity:0 } 8.4%, 100% { opacity:1 } }
+    @keyframes row0 { 0% { opacity:0 } 17.5%, 100% { opacity:1 } }
+    @keyframes row1 { 0% { opacity:0 } 18.36%, 100% { opacity:1 } }
+    @keyframes row2 { 0% { opacity:0 } 19.22%, 100% { opacity:1 } }
+    @keyframes row3 { 0% { opacity:0 } 20.08%, 100% { opacity:1 } }
+    @keyframes row4 { 0% { opacity:0 } 20.94%, 100% { opacity:1 } }
+    @keyframes row5 { 0% { opacity:0 } 21.8%, 100% { opacity:1 } }
+    @keyframes ready { 0% { opacity:0 } 23%, 100% { opacity:1 } }
+    @keyframes blink { 0%, 100% { opacity: 1 } 53% { opacity: 0 } }
+  </style>
+  <rect width="1200" height="462" rx="24" fill="#141d2b"/>
+  <path d="M0 54V24Q0 0 24 0H1176Q1200 0 1200 24V54Z" fill="#283348"/>
+  <circle cx="34" cy="27" r="9" fill="#ff807f"/>
+  <circle cx="65" cy="27" r="9" fill="#ffcb76"/>
+  <circle cx="96" cy="27" r="9" fill="#7cdfac"/>
+  <g font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#f2eefb">
+    <text x="600" y="35" fill="#d0d6ea" text-anchor="middle" font-size="24">kitty — zsh</text>
+    <g transform="translate(46 0)">
+      <g transform="translate(0 98)"><path d="M3-19L13-10 3-1" stroke="#9fef00" stroke-width="5.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="30" fill="#95d1ff" font-weight="bold">~</text><g transform="translate(72 0)"><clipPath id="cmd1"><rect class="line1" x="0" y="-27" width="102" height="35"/></clipPath><text clip-path="url(#cmd1)" fill="#f2eefb" textLength="102" lengthAdjust="spacingAndGlyphs">whoami</text><g class="line1"><rect class="block1" x="103" y="-23" width="15" height="28" fill="#9fef00"/></g></g></g>
+      <g transform="translate(0 133)" class="identity"><text fill="#ffae8c" font-weight="bold">Jeffery</text><text fill="#c2aaff" x="145">@LvQingRui</text></g>
+      <g transform="translate(0 182)" class="second"><path d="M3-19L13-10 3-1" stroke="#9fef00" stroke-width="5.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="30" fill="#95d1ff" font-weight="bold">~</text><g transform="translate(72 0)"><clipPath id="cmd2"><rect class="line2" x="0" y="-27" width="289" height="35"/></clipPath><text clip-path="url(#cmd2)" fill="#f2eefb" textLength="289" lengthAdjust="spacingAndGlyphs">cat about_me.yaml</text><g class="line2"><rect class="block2" x="290" y="-23" width="15" height="28" fill="#9fef00"/></g></g></g>
+    <g class="row0" transform="translate(0 217)"><text fill="#82e5c3">focus<tspan fill="#b7b7dc">:</tspan></text><text x="210" fill="#f2eefb">AI Agents / RAG / Backend</text></g>
+    <g class="row1" transform="translate(0 252)"><text fill="#82e5c3">languages<tspan fill="#b7b7dc">:</tspan></text><text x="210" fill="#f2eefb">Python / Kotlin / Lua</text></g>
+    <g class="row2" transform="translate(0 287)"><text fill="#82e5c3">editor<tspan fill="#b7b7dc">:</tspan></text><text x="210" fill="#f2eefb">Neovim</text></g>
+    <g class="row3" transform="translate(0 322)"><text fill="#82e5c3">terminal<tspan fill="#b7b7dc">:</tspan></text><text x="210" fill="#f2eefb">Kitty + tmux</text></g>
+    <g class="row4" transform="translate(0 357)"><text fill="#82e5c3">system<tspan fill="#b7b7dc">:</tspan></text><text x="210" fill="#f2eefb">macOS / Ubuntu</text></g>
+    <g class="row5" transform="translate(0 392)"><text fill="#82e5c3">goal<tspan fill="#b7b7dc">:</tspan></text><text x="210" fill="#ffae8c">Strive to be a Power User</text></g>
+      <g transform="translate(0 432)" class="ready"><path d="M3-19L13-10 3-1" stroke="#9fef00" stroke-width="5.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/><text x="30" fill="#95d1ff" font-weight="bold">~</text><rect x="72" y="-23" width="15" height="28" fill="#9fef00" opacity="1" class="blink"/></g>
+    </g>
+  </g>
+  <g transform="translate(794 98) scale(4.55)">
+<g shape-rendering="crispEdges" fill="#372653">
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .kitten-eye { animation: kittenBlink 5s step-end infinite }
+        .kitten-heart { animation: kittenFloat 3s step-end infinite }
+        .kitten-star { animation: kittenGlow 3s step-end infinite }
+      }
+      @keyframes kittenBlink { 0%,73% { opacity:1 } 70% { opacity:0 } }
+      @keyframes kittenFloat { 0%,88% { transform:none } 18%,68% { transform:translateY(-1px) } 38% { transform:translateY(-2px) } }
+      @keyframes kittenGlow { 0%,80% { opacity:1 } 46% { opacity:.5 } }
+    </style>
+    <!-- Pixel heart -->
+    <g class="kitten-heart">
+      <path fill="#fb7295" d="M53 7h2V5h4v2h2V5h4v2h2v5h-2v2h-2v2h-2v2h-2v-2h-2v-2h-2v-2h-2Z"/>
+      <path fill="#ff9da8" d="M53 7h2V5h4v2h2V5h4v2h1v3h-5v2h-4v-1h-4Z"/>
+      <path fill="#fff2d7" d="M55 8h1V7h2v2h-1v1h-2Z"/>
+    </g>
+    <path fill="#ffcb74" class="kitten-star" d="M6 16h1v3h1v1h2v1H8v1H7v3H6v-3H5v-1H3v-1h2v-1h1ZM64 44h1v2h2v1h-2v2h-1v-2h-2v-1h2Z"/>
+    <path fill="#d1beff" d="M30 3h1v2h2v1h-2v2h-1V6h-2V5h2ZM7 43h2v2H7ZM59 23h2v2h-2Z"/>
+    <path fill="#7662ab" d="M15 56h41v1h-4v1H19v-1h-4Z"/>
+    <!-- Body and ears -->
+    <path stroke="#c5b6f8" stroke-width="2" paint-order="stroke" d="M15 10h2V8h5v2h3v2h2v2h10v-2h2v-2h3V8h5v2h2v3h1v9h2v4h1v5h-1v8h-2v4h-1v8h-2v3h-2v1H19v-2h-2v-7h1v-5h-3v-2h-2v-3h-2V25h1v-3h2V13h1Z"/>
+    <path fill="#c9bcef" d="M17 11h4v1h3v2h2v2h12v-2h2v-2h3v-1h4v3h1v9h2v4h1v7h-1v3h-2v3h-2v10h-2v3H21v-2h-2v-5h1v-5h2v-1h-4v-2h-3v-3h-2v-9h1v-3h2v-9h1Z"/>
+    <path fill="#fffaf1" d="M17 10h4v2h3v2h2v2h12v-2h2v-2h3v-2h3v2h1v3h1v9h1v3h1v6h-1v3h-2v2h-3v2h-5v1H23v-1h-5v-3h-3v-3h-2v-8h1v-3h2v-9h1Z"/>
+    <path fill="#ffb5b0" d="M18 14h2v1h2v2h2v1h-3v1h-3ZM43 14h2v5h-3v-1h-3v-1h2v-2h2Z"/>
+    <path fill="#fffaf1" d="M23 42h15v-1h5v10H22v-7h1Z"/>
+    <path d="M20 40h4v1h6v2h-6v-1h-4ZM35 41h5v-1h3v2h-3v1h-5Z"/>
+    <!-- Whiskers and face -->
+    <path d="M10 28h6v1h-6Zm1 5h3v-1h3v1h-3v1h-3ZM48 28h6v1h-6Z"/>
+    <path d="M21 28h1v-2h2v-1h3v1h2v2h-3v-1h-2v1ZM37 27h5v1h-5Z"/>
+    <g class="kitten-eye">
+      <path d="M37 24h1v-1h3v1h1v5h-1v1h-3v-1h-1Z"/>
+      <path fill="#fffdf9" d="M38 24h2v2h-2Z"/>
+    </g>
+    <path d="M30 29h3v2h-1v1h2v-1h2v2h-1v1h-3v-1h-1v1h-3v-1h-1v-2h2v1h2v-1h-1Z"/>
+    <path fill="#ff9e9f" d="M18 32h1v-1h5v1h1v2h-1v1h-5v-1h-1ZM39 32h1v-1h5v1h1v2h-1v1h-5v-1h-1Z"/>
+    <path fill="#ffd3bf" d="M20 32h1v1h-1ZM22 32h1v1h-1ZM41 32h1v1h-1ZM43 32h1v1h-1Z"/>
+    <!-- Raised paw and toe beans -->
+    <path stroke="#c5b6f8" stroke-width="2" paint-order="stroke" d="M42 45h2v-5h1v-3h2v-3h2v-2h3v-1h4v1h2v2h2v9h-1v3h-2v2h-2v2h-3v2h-4v2h-5Z"/>
+    <path fill="#c9bcef" d="M42 45h4v-5h1v-3h2v-2h2v-1h2v-1h2v1h2v2h1v6h-1v3h-2v2h-2v2h-3v2h-4v1h-4Z"/>
+    <path fill="#fffaf1" d="M41 45h5v-5h1v-3h2v-2h2v-1h2v-1h2v1h2v7h-1v3h-2v2h-3v2h-4v2h-6Z"/>
+    <path fill="#ff91a1" d="M48 39h2v2h-2ZM51 36h2v2h-2ZM54 37h2v2h-2ZM49 43h1v-2h1v-1h2v1h1v3h-2v-1h-1v1h-2Z"/>
+    <path d="M16 51h1v-2h2v-2h3v-1h5v1h2v2h2v3h1v3H16Z"/>
+    <path fill="#fffaf1" d="M18 51h1v-1h2v-2h6v1h1v2h1v2H18Z"/>
+    <path fill="#ae92ce" d="M21 51h1v2h-1ZM25 51h1v2h-1Z"/>
+  </g>
+  </g>
+  <g transform="translate(831 397)"><rect x="0" width="29" height="16" rx="3" fill="#fd8789"/><rect x="33" width="29" height="16" rx="3" fill="#ffd47c"/><rect x="66" width="29" height="16" rx="3" fill="#9fef00"/><rect x="99" width="29" height="16" rx="3" fill="#83e4c1"/><rect x="132" width="29" height="16" rx="3" fill="#91ceff"/><rect x="165" width="29" height="16" rx="3" fill="#c3afff"/><rect x="198" width="29" height="16" rx="3" fill="#fcaddf"/><rect x="231" width="29" height="16" rx="3" fill="#fff4df"/></g>
+</svg>

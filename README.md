@@ -1,5 +1,10 @@
 <img src="./assets/jeffery.svg" width="100%" alt="Hi, I’m Jeffery. Python / Kotlin / Lua">
 
+<picture>
+  <source media="(max-width: 599px)" srcset="./assets/terminal-mobile.svg">
+  <img src="./assets/terminal.svg" width="100%" alt="Jeffery (@LvQingRui) · AI Agents / RAG / Backend · Python / Kotlin / Lua · Neovim / Kitty / tmux · macOS / Ubuntu · Strive to be a Power User">
+</picture>
+
 <img src="./assets/stack.svg" width="100%" alt="Python、Kotlin、Lua、Docker、Neovim 和 Git">
 
 ### 我做的项目
