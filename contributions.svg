@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="204" viewBox="0 0 1200 204" role="img" aria-labelledby="title desc">
   <title id="title">Jeffery’s contribution chase</title>
-  <desc id="desc">A white kitten chases a little fish across the GitHub contribution calendar for @LvQingRui. 2025-12-28 – 2026-12-30</desc>
+  <desc id="desc">A white kitten chases a little fish across the GitHub contribution calendar for @LvQingRui. 2025-12-28 – 2026-12-31</desc>
   <style>
     .base { fill: #ebeef3 }
     .l1 { fill: #99dfb9 }
@@ -482,6 +482,7 @@
     <use href="#day" x="1172" y="58"/>
     <use href="#day" x="1172" y="80"/>
     <use href="#day" x="1172" y="102"/>
+    <use href="#day" x="1172" y="124"/>
   </g>
   <g>
     <g transform="translate(50 102)"><use href="#day" class="snack l3" style="--lift:15px;animation-delay:-4.018s"/></g>
